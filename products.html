@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Listing | Crafted Treasures</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <style>
+    body { background: #fffbe6; margin:0; font-family: 'Segoe UI', sans-serif;}
+    .container { max-width: 900px; margin: 40px auto; padding: 30px; background:#fff; border-radius:18px; box-shadow:0 8px 32px -10px #dfdfdf;}
+    h2 { margin-bottom:16px; color:#8b4513;}
+    .filters, .search { display:flex; gap:18px; margin-bottom:20px;}
+    input, select { padding:7px; border-radius:7px; border:1px solid #8b45138b;}
+    .product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px;}
+    .card { background:#ffe4e1; border-radius:14px; box-shadow:0 2px 14px -5px #d2691e22; padding:20px; display:flex; flex-direction:column; align-items:center;}
+    .card img { width:120px; height:120px; object-fit:cover; border-radius:10px; margin-bottom:10px;}
+    .card h3 { font-size:1.12em; margin:0;}
+    .card .price { color:#d2691e;font-weight:bold; margin:4px 0 10px 0;}
+    .hidden { display:none;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Shop Handmade Crafts</h2>
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="Search crafts...">
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="Home Decor">Home Decor</option>
+        <option value="Jewelry">Jewelry</option>
+        <option value="Accessories">Accessories</option>
+      </select>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+
+  <script src="src/app.js"></script>
+</body>
+</html>

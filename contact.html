@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Crafted Treasures</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <style>
+    body { background: #fffbe6; margin:0; font-family: 'Segoe UI', sans-serif;}
+    .container { max-width: 480px; margin: 50px auto; padding: 30px; background:#fff; border-radius:16px; box-shadow:0 6px 32px -10px #dfdfdf;}
+    h2 { color:#8b4513; margin-bottom:10px;}
+    .form-group { margin-bottom:16px; }
+    label { font-weight:500; }
+    input, textarea {
+      width: 100%; padding: 9px; border-radius:7px; border:1px solid #8b45138b; margin-top:7px; font-size:1em;
+    }
+    button {
+      padding: 12px 32px;
+      background: #d2691e; border: none; border-radius: 30px;
+      color: #fff; font-size: 1em; cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover { background: #8b4513;}
+    .error { color: #cc0000; font-size: .97em; margin-bottom: 8px;}
+    .success { color: #1e7d34; font-size: 1em; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Contact Us</h2>
+    <form id="contactForm" autocomplete="off">
+      <div id="formMsg"></div>
+      <div class="form-group">
+        <label for="name">Name*</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email*</label>
+        <input type="email" id="email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message*</label>
+        <textarea id="message" rows="4" required></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+  <script>
+    // Basic JS validation
+    document.getElementById('contactForm').onsubmit = function(e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var message = document.getElementById('message').value.trim();
+      var msg = document.getElementById('formMsg');
+      msg.innerHTML = '';
+
+      let valid = true;
+      if (name.length < 2) {
+        msg.innerHTML += '<div class="error">Name must be at least 2 characters.</div>';
+        valid = false;
+      }
+      if (!/^[^@]+@[^@]+\.[^@]+$/.test(email)) {
+        msg.innerHTML += '<div class="error">Please enter a valid email.</div>';
+        valid = false;
+      }
+      if (message.length < 4) {
+        msg.innerHTML += '<div class="error">Message must be at least 4 characters.</div>';
+        valid = false;
+      }
+      if (valid) {
+        msg.innerHTML = '<div class="success">Thank you! Your message has been sent (demo).</div>';
+        document.getElementById('contactForm').reset();
+      }
+    };
+  </script>
+</body>
+</html>

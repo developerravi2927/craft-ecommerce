@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crafted Treasures</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(120deg, #f5f5dc 0%, #ffe4e1 100%);
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+    .hero {
+      text-align: center;
+      padding: 90px 20px 70px 20px;
+      animation: fadeIn 1.3s ease;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(40px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    .btn {
+      padding: 14px 34px;
+      background: #d2691e;
+      border: none;
+      border-radius: 30px;
+      color: #fff;
+      font-size: 1.2em;
+      cursor: pointer;
+      box-shadow: 0 4px 18px -2px #d2691e66;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #8b4513;
+    }
+  </style>
+</head>
+<body>
+ <div class="hero">
+  <h1 style="font-size:2.7em; margin-bottom:20px;">Crafted Treasures</h1>
+  <p style="font-size:1.4em; color:#59351c;">Handmade crafts to brighten your home. Discover beauty and care in every detail.</p>
+  <button class="btn" onclick="location.href='products.html'">Shop Crafts</button>
+  <br/><br/>
+  <button class="btn" onclick="location.href='contact.html'">Contact Us</button>
+</div>
+
+</body>
+</html>

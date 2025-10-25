@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Woven Wall Hanging",
+    "category": "Home Decor",
+    "price": 1199,
+    "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Handcrafted Beaded Necklace",
+    "category": "Jewelry",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1454023492550-5696f8ff10e1?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Macrame Plant Holder",
+    "category": "Accessories",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Hand-painted Ceramic Mug",
+    "category": "Home Decor",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Natural Soy Wax Candle",
+    "category": "Home Decor",
+    "price": 399,
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Knitted Coaster Set",
+    "category": "Accessories",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Boho Dream Catcher",
+    "category": "Home Decor",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1451481454041-104482d8e284?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Leather Wrapped Bracelet",
+    "category": "Jewelry",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1453896159946-8d1bc946c7b9?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Handwoven Storage Basket",
+    "category": "Home Decor",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Rustic Clay Vase",
+    "category": "Home Decor",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1526178613658-3c702b63800c?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Bright Seed Bead Earrings",
+    "category": "Jewelry",
+    "price": 449,
+    "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Bamboo Wind Chimes",
+    "category": "Home Decor",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1519121789258-b9de7c21f0a8?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 13,
+    "name": "Crochet Tote Bag",
+    "category": "Accessories",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1465101178521-c1a9136a3a1c?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 14,
+    "name": "Embroidered Brooch",
+    "category": "Accessories",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 15,
+    "name": "Wildflower Resin Pendant",
+    "category": "Jewelry",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=80"
+  }
+]
