@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Cart | Crafted Treasures</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <style>
+    body { background:#fffbe6; font-family: 'Segoe UI', sans-serif;}
+    .container {max-width:600px;margin:38px auto;padding:22px;background:#fff;border-radius:14px;box-shadow:0 6px 32px -10px #dfdfdf;}
+    h2 { color: #8b4513;}
+    table {width:100%;border-collapse:collapse;}
+    th, td {padding:9px;border-bottom:1px solid #eee;}
+    .btn {padding:7px 16px;border:none;border-radius:17px;background:#d2691e;color:#fff;cursor:pointer;}
+    .total {font-size:1.15em;font-weight:bold;margin-top:15px;color:#8b4513;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Your Cart</h2>
+    <div id="cartArea"></div>
+    <button class="btn" onclick="location.href='checkout.html'">Proceed to Checkout</button>
+  <button class="btn" onclick="location.href='cart.html'">View Cart</button>
+</div>
+  <script>
+    // products.json fetch karo
+    fetch('products.json')
+      .then(res => res.json())
+      .then(products => {
+        let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+        let area = document.getElementById('cartArea');
+        if(cart.length === 0) {
+          area.innerHTML = "<p>Your cart is empty!</p>";
+          return;
+        }
+        let html = `<table>
+          <tr><th>Product</th><th>Qty</th><th>Price</th><th>Remove</th></tr>`;
+        let total = 0;
+        cart.forEach(item => {
+          let prod = products.find(p => p.id === item.id);
+          if (prod) {
+            total += prod.price * item.qty;
+            html += `<tr>
+              <td>${prod.name}</td>
+              <td>${item.qty}</td>
+              <td>₹${prod.price * item.qty}</td>
+              <td><button class="btn" onclick="removeItem(${prod.id})">X</button></td>
+            </tr>`;
+          }
+        });
+        html += `</table>
+        <div class="total">Total: ₹${total}</div>`;
+        area.innerHTML = html;
+      });
+
+    function removeItem(id) {
+      let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+      cart = cart.filter(p => p.id !== id);
+      localStorage.setItem('cart', JSON.stringify(cart));
+      location.reload();
+    }
+  </script>
+</body>
+</html>
